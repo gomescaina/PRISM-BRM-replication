@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the manuscript and this archive."
+title: "PRISM — Replication materials"
+authors:
+  - family-names: "Teixeira Gomes"
+    given-names: "Cainã"
+    email: "gomescaina@gmail.com"
+    affiliation: "Instituto de Psicologia, Universidade de São Paulo (USP)"
+version: "1.0.0"
+date-released: "2026-04-16"
+license: "MIT"
+repository-code: "https://github.com/gomescaina/PRISM-REPLICATION"

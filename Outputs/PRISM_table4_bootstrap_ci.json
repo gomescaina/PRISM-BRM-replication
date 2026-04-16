@@ -1,0 +1,152 @@
+{
+  "n_boot": 200,
+  "seed": 42,
+  "n_users_resampled": 1359,
+  "rows": [
+    {
+      "column": "spearman_rho",
+      "label": "Spearman \u03c1 (on V*)",
+      "r_full": 0.849712,
+      "ci95_low": 0.847,
+      "ci95_high": 0.8518,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".850",
+        "ci95_low": ".847",
+        "ci95_high": ".852"
+      }
+    },
+    {
+      "column": "kendall_tau",
+      "label": "Kendall \u03c4 (on V*)",
+      "r_full": 0.852177,
+      "ci95_low": 0.8494,
+      "ci95_high": 0.8543,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".852",
+        "ci95_low": ".849",
+        "ci95_high": ".854"
+      }
+    },
+    {
+      "column": "rbo_p090",
+      "label": "RBO, p = .90",
+      "r_full": 0.828424,
+      "ci95_low": 0.8264,
+      "ci95_high": 0.8305,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".828",
+        "ci95_low": ".826",
+        "ci95_high": ".831"
+      }
+    },
+    {
+      "column": "rbo_p095",
+      "label": "RBO, p = .95",
+      "r_full": 0.933713,
+      "ci95_low": 0.9326,
+      "ci95_high": 0.9348,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".934",
+        "ci95_low": ".933",
+        "ci95_high": ".935"
+      }
+    },
+    {
+      "column": "rbo_p098",
+      "label": "RBO, p = .98",
+      "r_full": 0.975703,
+      "ci95_low": 0.9751,
+      "ci95_high": 0.9764,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".976",
+        "ci95_low": ".975",
+        "ci95_high": ".976"
+      }
+    },
+    {
+      "column": "tau_ap_yilmaz",
+      "label": "\u03c4_ap",
+      "r_full": 0.755265,
+      "ci95_low": 0.7502,
+      "ci95_high": 0.7596,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".755",
+        "ci95_low": ".750",
+        "ci95_high": ".760"
+      }
+    },
+    {
+      "column": "s2_naive",
+      "label": "S2 naive",
+      "r_full": 0.897865,
+      "ci95_low": 0.8961,
+      "ci95_high": 0.8993,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".898",
+        "ci95_low": ".896",
+        "ci95_high": ".899"
+      }
+    },
+    {
+      "column": "s2_minrank",
+      "label": "S2 min-rank",
+      "r_full": 0.913219,
+      "ci95_low": 0.9117,
+      "ci95_high": 0.9146,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".913",
+        "ci95_low": ".912",
+        "ci95_high": ".915"
+      }
+    },
+    {
+      "column": "jaccard_top8",
+      "label": "Jaccard top-8",
+      "r_full": 0.711048,
+      "ci95_low": 0.7075,
+      "ci95_high": 0.7137,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".711",
+        "ci95_low": ".708",
+        "ci95_high": ".714"
+      }
+    },
+    {
+      "column": "jaccard_top16",
+      "label": "Jaccard top-16",
+      "r_full": 0.806596,
+      "ci95_low": 0.8037,
+      "ci95_high": 0.8092,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".807",
+        "ci95_low": ".804",
+        "ci95_high": ".809"
+      }
+    },
+    {
+      "column": "s2_bt",
+      "label": "Bradley\u2013Terry\u2013derived",
+      "r_full": 0.757963,
+      "ci95_low": 0.7525,
+      "ci95_high": 0.762,
+      "frac_valid": 1.0,
+      "manuscript": {
+        "r": ".758",
+        "ci95_low": ".753",
+        "ci95_high": ".762"
+      }
+    }
+  ],
+  "note": "Cluster bootstrap: resample users with replacement, keep edges with both endpoints in drawn set; Pearson r on masked dyads.",
+  "manuscript_note": "When present, each row manuscript.{r,ci95_low,ci95_high} is three decimals (half-up); use for Table 4 in BRM_manuscript_objectives_and_method.html."
+}

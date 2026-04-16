@@ -1,0 +1,287 @@
+{
+  "cohort_n_users": 1359,
+  "demographics_rows_in_supabase": 953,
+  "demographics_missing_n": 406,
+  "demographics_missing_pct": 29.87,
+  "country_note": "Users are treated as Brazilian (Portuguese-language product); nationality was not verified in-database.",
+  "mean_s2_with_demographics": {
+    "n": 953,
+    "M": 71.76613581144836,
+    "SD": 1.144811324132741
+  },
+  "mean_s2_without_demographics": {
+    "n": 406,
+    "M": 71.68057052645206,
+    "SD": 1.1483263408180913
+  },
+  "missingness_tests": {
+    "mannwhitney_U": 201011.0,
+    "mannwhitney_p_two_sided": 0.25413312048742276,
+    "welch_t": 1.258429574603518,
+    "welch_p_two_sided": 0.20862165979503824
+  },
+  "degree_incident_dyads_balance": {
+    "mean_degree_with_demographics": 1252.8982161594963,
+    "mean_degree_without_demographics": 1313.0,
+    "mannwhitney_U": 184324.0,
+    "mannwhitney_p_two_sided": 8.553989507061462e-06,
+    "welch_t": -6.868655962609303,
+    "welch_p_two_sided": 1.1689783105044154e-11
+  },
+  "demographics_row_timing": {
+    "n_with_parseable_created_at": 953,
+    "created_at_p25_epoch_seconds": 1770141445.93534,
+    "n_users_in_p25_subcohort_regression": 715
+  },
+  "age_among_users_with_demographics": {
+    "n": 953,
+    "M": 34.948583420776494,
+    "SD": 10.365813265289864,
+    "min": 13.0,
+    "max": 76.0
+  },
+  "spearman_age_vs_mean_s2": {
+    "rho": 0.09657189527424087,
+    "p_two_sided": 0.0028422166248557633
+  },
+  "age_bands_mean_s2": [
+    {
+      "band": "13–28",
+      "n_users": 277,
+      "mean_s2_M": 71.57958748042118,
+      "mean_s2_SD": 1.221039749218159
+    },
+    {
+      "band": "28–33",
+      "n_users": 276,
+      "mean_s2_M": 71.78096638254604,
+      "mean_s2_SD": 1.1561268619365728
+    },
+    {
+      "band": "33–41",
+      "n_users": 258,
+      "mean_s2_M": 71.76123936885509,
+      "mean_s2_SD": 1.1262140270181402
+    },
+    {
+      "band": "41–76",
+      "n_users": 244,
+      "mean_s2_M": 71.92160053797579,
+      "mean_s2_SD": 1.070226965759557
+    }
+  ],
+  "gender_counts_users_with_mean_s2": {
+    "Female": 611,
+    "Male": 322,
+    "Other / NB / PNT": 20
+  },
+  "gender_mean_s2_per_user": {
+    "Female": {
+      "n": 611,
+      "M": 71.91683604119058,
+      "SD": 1.1003695117751198,
+      "median": 72.03784996191926
+    },
+    "Male": {
+      "n": 322,
+      "M": 71.48566901029294,
+      "SD": 1.155321138509456,
+      "median": 71.51226553693837
+    },
+    "Other / NB / PNT": {
+      "n": 20,
+      "M": 71.67775929142637,
+      "SD": 1.4737518922801576,
+      "median": 71.52476043412034
+    }
+  },
+  "kruskal_mean_s2_by_gender_group": {
+    "H": 34.23960831554918,
+    "p": 3.672514532522144e-08,
+    "groups": [
+      "Female",
+      "Male",
+      "Other / NB / PNT"
+    ]
+  },
+  "dyad_s2_binary_gender_pairs": {
+    "MM": {
+      "n_dyads": 45924,
+      "M": 71.35679085227768,
+      "SD": 4.019392133159688,
+      "median": 71.38615
+    },
+    "FF": {
+      "n_dyads": 173927,
+      "M": 72.18566982412162,
+      "SD": 3.92863986443818,
+      "median": 72.2705
+    },
+    "MF": {
+      "n_dyads": 179131,
+      "M": 71.59939619049746,
+      "SD": 3.9652128425777837,
+      "median": 71.6472
+    }
+  },
+  "kruskal_dyad_s2_mm_ff_mf": {
+    "H": 2631.7652097911687,
+    "p": 0.0
+  },
+  "gender_labels_pt_to_en_table": {
+    "masculino": "Male",
+    "feminino": "Female",
+    "nao_binario": "Non-binary",
+    "prefiro_nao_informar": "Prefer not to say",
+    "outro": "Other"
+  },
+  "multivariable_regression_per_user_mean_s2": {
+    "ols_per_user_mean_s2_full": {
+      "label": "full_three_level_gender",
+      "formula": "mean_s2 ~ age + C(gender_mrf, Treatment(reference='Female'))",
+      "n": 953,
+      "r_squared": 0.0383989278430199,
+      "adj_r_squared": 0.03535909305221807,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 42,
+      "coefficients": [
+        {
+          "term": "Intercept",
+          "coef": 71.58960025537482,
+          "se_hc3": 0.141269715155578,
+          "t": 506.75829689706933,
+          "p_two_sided": 0.0,
+          "ci95_boot_low": 71.33026950255251,
+          "ci95_boot_high": 71.86992130945625
+        },
+        {
+          "term": "C(gender_mrf, Treatment(reference='Female'))[T.Male]",
+          "coef": -0.4128165378252373,
+          "se_hc3": 0.0794644127096056,
+          "t": -5.194986330973492,
+          "p_two_sided": 2.047348827482403e-07,
+          "ci95_boot_low": -0.5696872959690629,
+          "ci95_boot_high": -0.2652035741193285
+        },
+        {
+          "term": "C(gender_mrf, Treatment(reference='Female'))[T.Other]",
+          "coef": -0.22853747683147327,
+          "se_hc3": 0.34292230081085595,
+          "t": -0.6664409876263095,
+          "p_two_sided": 0.5051292713783702,
+          "ci95_boot_low": -0.9095575316631141,
+          "ci95_boot_high": 0.41996927418847696
+        },
+        {
+          "term": "age",
+          "coef": 0.009179609068980746,
+          "se_hc3": 0.0035838202477429713,
+          "t": 2.5614033166875227,
+          "p_two_sided": 0.010425025349895384,
+          "ci95_boot_low": 0.002059785885803645,
+          "ci95_boot_high": 0.015773707923100153
+        }
+      ],
+      "wald_joint_gender_hc3": {
+        "statistic": 27.05567317637855,
+        "p_value": 1.3333225298080592e-06
+      }
+    },
+    "ols_per_user_mean_s2_male_female_only": {
+      "label": "male_female_only",
+      "formula": "mean_s2 ~ age + C(gender_mrf, Treatment(reference='Female'))",
+      "n": 933,
+      "r_squared": 0.039876601576551485,
+      "adj_r_squared": 0.037811820074565516,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 42,
+      "coefficients": [
+        {
+          "term": "Intercept",
+          "coef": 71.57815472741203,
+          "se_hc3": 0.1426624649568954,
+          "t": 501.73081440194466,
+          "p_two_sided": 0.0,
+          "ci95_boot_low": 71.27796824552117,
+          "ci95_boot_high": 71.86217576016115
+        },
+        {
+          "term": "C(gender_mrf, Treatment(reference='Female'))[T.Male]",
+          "coef": -0.4121747037390392,
+          "se_hc3": 0.07949742790672383,
+          "t": -5.184755212742899,
+          "p_two_sided": 2.1629876781264995e-07,
+          "ci95_boot_low": -0.566239515301074,
+          "ci95_boot_high": -0.2514517550352065
+        },
+        {
+          "term": "age",
+          "coef": 0.009500678697891115,
+          "se_hc3": 0.0036227647983448903,
+          "t": 2.622493931218397,
+          "p_two_sided": 0.0087288822390777,
+          "ci95_boot_low": 0.0025965100975233945,
+          "ci95_boot_high": 0.0170023268333145
+        }
+      ],
+      "wald_joint_gender_hc3": {
+        "statistic": 26.88168661606466,
+        "p_value": 2.1629876781265082e-07
+      }
+    },
+    "n_users_in_regression_sample": 953,
+    "note": "Outcome is each user's mean dyadic S2 over retained edges. Inference for auxiliary OLS: 95% percentile intervals from 2000 nonparametric bootstrap replicates resampling users with replacement (seed 42); HC3 SE and Wald tests on the full-sample fit are retained for comparison. Female is reference for gender. Mean S2 per user is a summary of dependent dyads; bootstrap aligns the replication unit with the person, not a dyad-level hierarchical model.",
+    "ols_per_user_mean_s2_after_demo_row_p25": {
+      "label": "after_demographics_created_at_p25",
+      "formula": "mean_s2 ~ age + C(gender_mrf, Treatment(reference='Female'))",
+      "n": 715,
+      "r_squared": 0.038024360434853466,
+      "adj_r_squared": 0.03396539149154065,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 42,
+      "coefficients": [
+        {
+          "term": "Intercept",
+          "coef": 71.46971841970117,
+          "se_hc3": 0.1648080993269449,
+          "t": 433.65416330613795,
+          "p_two_sided": 0.0,
+          "ci95_boot_low": 71.15414152792776,
+          "ci95_boot_high": 71.7963001507807
+        },
+        {
+          "term": "C(gender_mrf, Treatment(reference='Female'))[T.Male]",
+          "coef": -0.3806295155234829,
+          "se_hc3": 0.09227292359498496,
+          "t": -4.125040160146938,
+          "p_two_sided": 3.7067007195711166e-05,
+          "ci95_boot_low": -0.5656845961382541,
+          "ci95_boot_high": -0.19032109391147337
+        },
+        {
+          "term": "C(gender_mrf, Treatment(reference='Female'))[T.Other]",
+          "coef": -0.11226114170858054,
+          "se_hc3": 0.3477544361829981,
+          "t": -0.32281728147245137,
+          "p_two_sided": 0.7468336244157079,
+          "ci95_boot_low": -0.7627999399926625,
+          "ci95_boot_high": 0.5151147638618889
+        },
+        {
+          "term": "age",
+          "coef": 0.011265739470502741,
+          "se_hc3": 0.00411853889553448,
+          "t": 2.7353728485404387,
+          "p_two_sided": 0.00623096539223207,
+          "ci95_boot_low": 0.002935640724087232,
+          "ci95_boot_high": 0.019128121198827668
+        }
+      ],
+      "wald_joint_gender_hc3": {
+        "statistic": 17.021517417925423,
+        "p_value": 0.00020129104564158858
+      }
+    },
+    "subcohort_p25_note": "Users with user_demographics.created_at at or above the cohort 25th percentile of that timestamp (excludes the earliest quarter of stored form submissions)."
+  }
+}

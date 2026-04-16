@@ -1,0 +1,55 @@
+{
+  "n_items": 24,
+  "n_duels_per_session": 450,
+  "reps_per_rho": 400,
+  "seed": 42,
+  "kappa": 3.76,
+  "summary": [
+    {
+      "rho_latent": 0.2,
+      "n_reps": 400,
+      "recovery_spearman_vs_true_align_s2": 0.7039450588850918,
+      "n_finite": 400,
+      "recovery_spearman_vs_true_align_spearman": 0.8383820992473474,
+      "recovery_spearman_vs_true_align_kendall": 0.8306284430554276,
+      "recovery_spearman_vs_true_align_rbo98": 0.7245628868410005,
+      "recovery_spearman_vs_true_align_tau_ap": 0.7509403114724027,
+      "recovery_spearman_vs_true_s2_s2": 0.7784476777979862,
+      "recovery_spearman_vs_true_s2_spearman": 0.7029430447406616,
+      "recovery_spearman_vs_true_s2_kendall": 0.7021751308632697,
+      "recovery_spearman_vs_true_s2_rbo98": 0.7839084619278871,
+      "recovery_spearman_vs_true_s2_tau_ap": 0.6027153919711998
+    },
+    {
+      "rho_latent": 0.5,
+      "n_reps": 400,
+      "recovery_spearman_vs_true_align_s2": 0.576542820242922,
+      "n_finite": 400,
+      "recovery_spearman_vs_true_align_spearman": 0.77052916643571,
+      "recovery_spearman_vs_true_align_kendall": 0.7530965723955254,
+      "recovery_spearman_vs_true_align_rbo98": 0.5752189594688709,
+      "recovery_spearman_vs_true_align_tau_ap": 0.6720253293403979,
+      "recovery_spearman_vs_true_s2_s2": 0.6898233738960868,
+      "recovery_spearman_vs_true_s2_spearman": 0.5617422152658996,
+      "recovery_spearman_vs_true_s2_kendall": 0.566760673701837,
+      "recovery_spearman_vs_true_s2_rbo98": 0.67372846080288,
+      "recovery_spearman_vs_true_s2_tau_ap": 0.5392361202257514
+    },
+    {
+      "rho_latent": 0.8,
+      "n_reps": 400,
+      "recovery_spearman_vs_true_align_s2": 0.5143672171492509,
+      "n_finite": 400,
+      "recovery_spearman_vs_true_align_spearman": 0.6434792705741758,
+      "recovery_spearman_vs_true_align_kendall": 0.6121913182317016,
+      "recovery_spearman_vs_true_align_rbo98": 0.4721449848165144,
+      "recovery_spearman_vs_true_align_tau_ap": 0.5257571696452634,
+      "recovery_spearman_vs_true_s2_s2": 0.6479612997581234,
+      "recovery_spearman_vs_true_s2_spearman": 0.5424621819013726,
+      "recovery_spearman_vs_true_s2_kendall": 0.5456857882144022,
+      "recovery_spearman_vs_true_s2_rbo98": 0.617243545272158,
+      "recovery_spearman_vs_true_s2_tau_ap": 0.44150244689029305
+    }
+  ],
+  "note": "recovery_spearman_vs_true_align_* = Spearman r between latent rank correlation and each estimated metric. recovery_spearman_vs_true_s2_* = Spearman r between true S2 (from latent ranks) and each noisy estimate \u2014 targets the gap-based agreement construct."
+}

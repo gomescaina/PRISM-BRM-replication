@@ -1,0 +1,44 @@
+PRISM / BRM submission — supplementary replication bundle
+============================================================
+
+Journal: Behavior Research Methods — submission guidelines:
+https://link.springer.com/journal/13428/submission-guidelines
+
+Do not upload raw pairwise exports that contain emails or direct identifiers (e.g. development
+artifacts such as s2_calibration_pairs_raw.json). Only the renamed Outputs/ JSON and optional
+Large_artifacts_optional/ files listed below belong in the journal bundle.
+
+This folder accompanies the main manuscript. Layout:
+
+  Code/          Python analysis scripts (PRISM calibration, benchmarks, resampling, Monte Carlo).
+  Outputs/       Machine-readable summaries (JSON) used in or supporting the tables.
+  Large_artifacts_optional/   Frozen session cache and full pairwise line file (large; include if required).
+  PRISM_Replication_Guide.txt  This file.
+
+Outputs (JSON) — file names
+---------------------------
+
+  PRISM_coverage_gate_metrics.json  <-  s2_reanalysis_coverage_metrics.json
+  PRISM_pair_graph_diagnosis.json  <-  s2_pair_graph_diagnosis.json
+  PRISM_table4_bootstrap_ci.json  <-  table4_bootstrap_ci.json
+  PRISM_monte_carlo_recovery.json  <-  s2_recovery_simulation.json
+  PRISM_monte_carlo_factorial.json  <-  s2_recovery_simulation_factorial.json
+  PRISM_demographics_report.json  <-  s2_demographics_report.json
+
+Code/ — scripts copied:
+  diagnose_s2_pair_graph.py
+  generate_s2_calibration_report_extended.py
+  generate_s2_full_calibration_report.py
+  s2_backfill_rbo_ap.py
+  s2_coverage_threshold_sweep.py
+  s2_demographics_analysis.py
+  s2_monte_carlo.py
+  s2_reanalysis_plan_outputs.py
+  s2_recovery_simulation.py
+  s2_recovery_simulation_factorial.py
+  s2_table4_bootstrap_ci.py
+  s2_test_pairs.py
+
+Large_artifacts_optional/ (if present):
+  session_cache_frozen.pkl.gz
+  PRISM_pairwise_reanalysis.jsonl

@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-04-13T19:33:28Z",
+  "session_cache": "C:\\Users\\caina\\Desktop\\values-clarification-vercel-wh\\docs\\s2_calibration\\_session_cache.pkl.gz",
+  "n_users": 1359,
+  "production_min_coverage_default": 0.8,
+  "thresholds": [
+    {
+      "min_coverage": 0.0,
+      "n_pairs_included": 922761,
+      "n_pairs_excluded": 0,
+      "n_components": 1,
+      "components": [
+        {
+          "n_users": 1359,
+          "n_edges": 922761,
+          "max_edges_if_clique": 922761,
+          "is_clique": true,
+          "min_idx": 0,
+          "max_idx": 1358
+        }
+      ],
+      "exclusion_reason_counts": {}
+    },
+    {
+      "min_coverage": 0.65,
+      "n_pairs_included": 920047,
+      "n_pairs_excluded": 2714,
+      "n_components": 2,
+      "components": [
+        {
+          "n_users": 1357,
+          "n_edges": 920046,
+          "max_edges_if_clique": 920046,
+          "is_clique": true,
+          "min_idx": 0,
+          "max_idx": 1358
+        },
+        {
+          "n_users": 2,
+          "n_edges": 1,
+          "max_edges_if_clique": 1,
+          "is_clique": true,
+          "min_idx": 2,
+          "max_idx": 517
+        }
+      ],
+      "exclusion_reason_counts": {
+        "coverage_below_threshold": 2714
+      }
+    },
+    {
+      "min_coverage": 0.7,
+      "n_pairs_included": 920004,
+      "n_pairs_excluded": 2757,
+      "n_components": 2,
+      "components": [
+        {
+          "n_users": 1357,
+          "n_edges": 920003,
+          "max_edges_if_clique": 920046,
+          "is_clique": false,
+          "min_idx": 0,
+          "max_idx": 1358
+        },
+        {
+          "n_users": 2,
+          "n_edges": 1,
+          "max_edges_if_clique": 1,
+          "is_clique": true,
+          "min_idx": 2,
+          "max_idx": 517
+        }
+      ],
+      "exclusion_reason_counts": {
+        "coverage_below_threshold": 2757
+      }
+    },
+    {
+      "min_coverage": 0.75,
+      "n_pairs_included": 920004,
+      "n_pairs_excluded": 2757,
+      "n_components": 2,
+      "components": [
+        {
+          "n_users": 1357,
+          "n_edges": 920003,
+          "max_edges_if_clique": 920046,
+          "is_clique": false,
+          "min_idx": 0,
+          "max_idx": 1358
+        },
+        {
+          "n_users": 2,
+          "n_edges": 1,
+          "max_edges_if_clique": 1,
+          "is_clique": true,
+          "min_idx": 2,
+          "max_idx": 517
+        }
+      ],
+      "exclusion_reason_counts": {
+        "coverage_below_threshold": 2757
+      }
+    },
+    {
+      "min_coverage": 0.8,
+      "n_pairs_included": 863545,
+      "n_pairs_excluded": 59216,
+      "n_components": 3,
+      "components": [
+        {
+          "n_users": 1314,
+          "n_edges": 862641,
+          "max_edges_if_clique": 862641,
+          "is_clique": true,
+          "min_idx": 0,
+          "max_idx": 1358
+        },
+        {
+          "n_users": 43,
+          "n_edges": 903,
+          "max_edges_if_clique": 903,
+          "is_clique": true,
+          "min_idx": 26,
+          "max_idx": 1264
+        },
+        {
+          "n_users": 2,
+          "n_edges": 1,
+          "max_edges_if_clique": 1,
+          "is_clique": true,
+          "min_idx": 2,
+          "max_idx": 517
+        }
+      ],
+      "exclusion_reason_counts": {
+        "coverage_below_threshold": 59216
+      }
+    },
+    {
+      "min_coverage": 0.85,
+      "n_pairs_included": 863545,
+      "n_pairs_excluded": 59216,
+      "n_components": 3,
+      "components": [
+        {
+          "n_users": 1314,
+          "n_edges": 862641,
+          "max_edges_if_clique": 862641,
+          "is_clique": true,
+          "min_idx": 0,
+          "max_idx": 1358
+        },
+        {
+          "n_users": 43,
+          "n_edges": 903,
+          "max_edges_if_clique": 903,
+          "is_clique": true,
+          "min_idx": 26,
+          "max_idx": 1264
+        },
+        {
+          "n_users": 2,
+          "n_edges": 1,
+          "max_edges_if_clique": 1,
+          "is_clique": true,
+          "min_idx": 2,
+          "max_idx": 517
+        }
+      ],
+      "exclusion_reason_counts": {
+        "coverage_below_threshold": 59216
+      }
+    },
+    {
+      "min_coverage": 0.9,
+      "n_pairs_included": 863545,
+      "n_pairs_excluded": 59216,
+      "n_components": 3,
+      "components": [
+        {
+          "n_users": 1314,
+          "n_edges": 862641,
+          "max_edges_if_clique": 862641,
+          "is_clique": true,
+          "min_idx": 0,
+          "max_idx": 1358
+        },
+        {
+          "n_users": 43,
+          "n_edges": 903,
+          "max_edges_if_clique": 903,
+          "is_clique": true,
+          "min_idx": 26,
+          "max_idx": 1264
+        },
+        {
+          "n_users": 2,
+          "n_edges": 1,
+          "max_edges_if_clique": 1,
+          "is_clique": true,
+          "min_idx": 2,
+          "max_idx": 517
+        }
+      ],
+      "exclusion_reason_counts": {
+        "coverage_below_threshold": 59216
+      }
+    }
+  ],
+  "interpretation_hint": "Se n_components>1 já com min_coverage=0, a desconexão não vem só do corte de coverage (|V*|<2 entre grupos). Se componentes=1 com tau=0 e >1 só com tau alto, o gate de coverage fragmenta."
+}
